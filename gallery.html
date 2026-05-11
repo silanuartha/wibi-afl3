@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Photo Gallery – Visual yang merekam proses kreatif, petualangan, dan momen-momen." />
+  <title>AFL3 - Gallery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="index.html" class="nav-logo" aria-label="Wibi Home">
+        <img src="assets/logo.png" alt="Wibi Logo" class="logo-img" />
+        Wibi
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="hobby.html">Hobby</a></li>
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+      </ul>
+
+      <button class="nav-hamburger" id="hamburger"
+              aria-label="Toggle menu" aria-expanded="false"
+              aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav-mobile" id="mobileMenu" role="menu">
+    <a href="index.html"   role="menuitem">Home</a>
+    <a href="hobby.html"   role="menuitem">Hobby</a>
+    <a href="gallery.html" class="active" role="menuitem">Gallery</a>
+  </div>
+
+  <main>
+
+    <header class="page-header animate-in">
+      <div class="container">
+        <h1>Photo Gallery</h1>
+        <p>Visual yang merekam proses kreatif, petualangan, dan momen-momen</p>
+      </div>
+    </header>
+
+    <section class="gallery-section" aria-label="Photo gallery">
+      <div class="container">
+        <div class="gallery-grid">
+
+          <div class="gallery-item reveal"
+               data-src="assets/touring_di_jalan_raya.jpeg"
+               data-caption="Foto kenangan saat touring"
+               tabindex="0"
+               role="button"
+               aria-label="Foto touring">
+            <img src="assets/touring_di_jalan_raya.jpeg" alt="Touring" />
+            <div class="gallery-overlay">
+              <span class="gallery-label">Foto kenangan saat touring</span>
+            </div>
+          </div>
+
+          <div class="gallery-item reveal"
+               data-src="assets/touring_pegunungan.png"
+               data-caption="Rombongan touring pada jalur pegunungan"
+               tabindex="0"
+               role="button"
+               aria-label="Foto rombongan touring">
+            <img src="assets/touring_pegunungan.png" alt="Touring pegunungan" />
+            <div class="gallery-overlay">
+              <span class="gallery-label">Touring Jalur Pegunungan</span>
+            </div>
+          </div>
+
+          <div class="gallery-item reveal"
+               data-src="assets/pelabuhan_gilimanuk.jpeg"
+               data-caption="Pelabuhan Gilimanuk"
+               tabindex="0"
+               role="button"
+               aria-label="Foto pelabuhan Gilimanuk">
+            <img src="assets/pelabuhan_gilimanuk.jpeg" alt="Pelabuhan Gilimanuk" />
+            <div class="gallery-overlay">
+              <span class="gallery-label">Pelabuhan Gilimanuk</span>
+            </div>
+          </div>
+
+          <div class="gallery-item reveal"
+               data-src="assets/sketsa_wajah_tua.jpeg"
+               data-caption="Sketsa wajah"
+               tabindex="0"
+               role="button"
+               aria-label="Gambar sketsa wajah">
+            <img src="assets/sketsa_wajah_tua.jpeg" alt="Sketsa wajah" />
+            <div class="gallery-overlay">
+              <span class="gallery-label">Sketsa Wajah</span>
+            </div>
+          </div>
+
+          <div class="gallery-item reveal"
+               data-src="assets/proses_menggambar.png"
+               data-caption="Menggambar"
+               tabindex="0"
+               role="button"
+               aria-label="Foto proses menggambar">
+            <img src="assets/proses_menggambar.png" alt="Menggambar" />
+            <div class="gallery-overlay">
+              <span class="gallery-label">Menggambar</span>
+            </div>
+          </div>
+
+          <div class="gallery-item reveal"
+               data-src="assets/anatomi_wajah.jpeg"
+               data-caption="Sketsa anatomi wajah"
+               tabindex="0"
+               role="button"
+               aria-label="Foto sketsa anatomi wajah">
+            <img src="assets/anatomi_wajah.jpeg" alt="Sketsa anatomi wajah" />
+            <div class="gallery-overlay">
+              <span class="gallery-label">Sketsa Wajah</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image lightbox">
+    <div class="lightbox-inner">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">&times;</button>
+      <img class="lightbox-img" id="lightboxImg" src="" alt="Gallery image" />
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-name">Wibi</span>
+        <p>Informatika · Menggambar · Touring</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="hobby.html">Hobby</a>
+        <a href="gallery.html">Gallery</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Komang Sila Nuartha Wibisana</p>
+    </div>
+  </div>
+</footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

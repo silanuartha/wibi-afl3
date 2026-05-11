@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="My Hobby Stories – Refleksi mengenai kreativitas, petualangan, dan proses penemuan jati diri." />
+  <title>AFL3 - Hobby</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="index.html" class="nav-logo" aria-label="Wibi Home">
+        <img src="assets/logo.png" alt="Wibi Logo" class="logo-img" />
+        Wibi
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="hobby.html" class="active">Hobby</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+      </ul>
+
+      <button class="nav-hamburger" id="hamburger"
+              aria-label="Toggle menu" aria-expanded="false"
+              aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav-mobile" id="mobileMenu" role="menu">
+    <a href="index.html"   role="menuitem">Home</a>
+    <a href="hobby.html"   class="active" role="menuitem">Hobby</a>
+    <a href="gallery.html" role="menuitem">Gallery</a>
+  </div>
+
+  <main>
+
+    <header class="page-header animate-in">
+      <div class="container">
+        <h1>My Hobby Stories</h1>
+        <p>Refleksi mengenai kreativitas, petualangan, dan proses penemuan jati diri</p>
+      </div>
+    </header>
+
+    <section class="hobby-section" aria-label="Hobby content">
+      <div class="container">
+        <div class="hobby-layout">
+
+          <article class="hobby-main reveal">
+
+            <div class="hobby-featured-img">
+              <img src="assets/hobby_drawing.png" alt="gambar" />
+            </div>
+
+            <div class="hobby-article-content">
+              <h2 class="hobby-article-title">My Hobby Stories</h2>
+            <div class="hobby-article-body">
+              <p>
+                Saya adalah pribadi yang cukup santai dan suka bercanda,
+                terutama saat sedang bersama orang-orang yang sefrekuensi. Di
+                balik sifat yang terlihat ringan itu, ada sisi kreatif yang cukup
+                kuat dalam diri saya. Saya memiliki hobi menggambar dan membuat
+                sketsa sederhana sebagai cara menyalurkan ide maupun perasaan.
+                Warna-warna seperti coklat, putih, hijau tua, dan berbagai earth
+                tone lainnya selalu terasa dekat dengan karakter saya, tenang,
+                natural, dan tidak berlebihan. Menggambar bagi saya bukan sekadar
+                hobi, tetapi juga ruang untuk berpikir dan bereksplorasi tanpa
+                batas.
+              </p>
+              <p>
+                Saat ini saya berusia 18 tahun dan sedang menempuh pendidikan
+                di program studi Informatika. Dunia teknologi dan logika
+                pemrograman memang terlihat berbeda dengan dunia seni, tetapi
+                bagi saya keduanya justru saling melengkapi. Kreativitas membantu
+                saya melihat solusi dari sudut pandang yang tidak biasa, sementara
+                logika informatika melatih saya untuk berpikir terstruktur.
+                Kombinasi keduanya membuat saya merasa nyaman dalam proses
+                belajar dan berkembang.
+              </p>
+              <p>
+                Selain itu, saya juga memiliki ketertarikan pada dunia otomotif,
+                khususnya motoran atau touring jarak jauh. Perjalanan seperti dari
+                Bali ke Surabaya memberi pengalaman yang bukan hanya soal jarak,
+                tetapi juga tentang kebebasan dan refleksi diri.
+                Saya cenderung lebih nyaman menghabiskan waktu sendiri atau
+                bersama orang-orang yang benar-benar cocok dan satu frekuensi.
+                Bagi saya, kualitas kebersamaan jauh lebih penting daripada
+                sekadar banyaknya teman.
+              </p>
+            </div>
+
+            <div class="hobby-cards">
+
+            </div>
+
+          </article>
+
+          <aside class="hobby-sidebar reveal">
+            <div class="sidebar-card">
+              <h3 class="sidebar-title">Recent Post</h3>
+
+              <div class="recent-post">
+                <div class="recent-post-img">
+                  <img src="assets/bali_surabaya.png" alt="Bali to Surabaya touring" />
+                </div>
+                <h4>
+                  Bali to Surabaya:<br />
+                  <span>A Journey of Self-Discovery</span>
+                </h4>
+                <time class="recent-post-date" datetime="2026-02-28">February 31, 2026</time>
+              </div>
+
+              <div class="recent-post">
+                <div class="recent-post-img">
+                  <img src="assets/finding_peace.png" alt="proses menggambar" />
+                </div>
+                <h4>
+                  Finding Peace in Lines:<br />
+                  <span>The Meditation of Drawing</span>
+                </h4>
+                <time class="recent-post-date" datetime="2026-02-28">February 30, 2026</time>
+              </div>
+
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-name">Wibi</span>
+        <p>Informatika · Menggambar · Touring</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="hobby.html">Hobby</a>
+        <a href="gallery.html">Gallery</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Komang Sila Nuartha Wibisana</p>
+    </div>
+  </div>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

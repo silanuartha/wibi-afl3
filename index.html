@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Komang Sila Nuartha Wibisana – Creative technologist, visual storyteller, and curious explorer." />
+  <title>AFL3 - Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="index.html" class="nav-logo" aria-label="Wibi Home">
+        <img src="assets/logo.png" alt="Wibi Logo" class="logo-img" />
+        Wibi
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="index.html"   class="active">Home</a></li>
+        <li><a href="hobby.html">Hobby</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+      </ul>
+
+      <button class="nav-hamburger" id="hamburger"
+              aria-label="Toggle menu" aria-expanded="false"
+              aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav-mobile" id="mobileMenu" role="menu">
+    <a href="index.html"   class="active" role="menuitem">Home</a>
+    <a href="hobby.html"   role="menuitem">Hobby</a>
+    <a href="gallery.html" role="menuitem">Gallery</a>
+  </div>
+
+  <main>
+
+    <section class="hero" aria-label="Hero section">
+      <div class="container">
+        <div class="hero-inner">
+
+          <div class="hero-text">
+            <h1 class="animate-in delay-1">
+              Komang Sila<br />
+              Nuartha Wibisana
+            </h1>
+            <p class="hero-subtitle animate-in delay-2">
+              Creative technologist, visual storyteller, and curious explorer
+            </p>
+            <p class="hero-desc animate-in delay-3">
+              Sebagai mahasiswa Informatika yang antusias terhadap
+              perkembangan teknologi, saya berkomitmen mengembangkan
+              solusi yang berdampak, mengekspresikan ide melalui karya
+              visual, serta memperluas wawasan dengan menjelajahi
+              berbagai pengalaman baru.
+            </p>
+            <div class="hero-actions animate-in delay-4">
+              <a href="hobby.html"   class="btn btn-primary">View Hobby</a>
+              <a href="gallery.html" class="btn btn-outline">View Gallery</a>
+            </div>
+          </div>
+
+          <div class="hero-image-wrap animate-in delay-2">
+            <img src="assets/foto_profil.jpeg" alt="Komang Sila Nuartha Wibisana" />
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" aria-labelledby="about-heading">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <h2 id="about-heading">About Me</h2>
+          <p>Perpaduan antara pemikiran analitis dan ekspresi kreatif.</p>
+        </div>
+
+        <div class="about-inner">
+
+          <div class="about-text reveal">
+            <p>
+              Halo, perkenalkan saya Komang Sila Nuartha Wibisana, mahasiswa
+              Informatika berusia 18 tahun. Keseharian saya diisi dengan
+              kegiatan perkuliahan, mengerjakan tantangan pemrograman, serta
+              mengembangkan berbagai projek.
+            </p>
+            <p>
+              Di luar aktivitas akademik, saya meluangkan waktu untuk
+              menggambar dan merencanakan perjalanan menggunakan sepeda motor.
+              Bagi saya, perjalanan memberikan ketenangan sekaligus perspektif
+              baru.
+            </p>
+            <p>
+              Saya merupakan pribadi yang cenderung introvert dan lebih
+              mengutamakan kualitas dalam menjalin relasi. Saya menghargai
+              lingkungan pertemanan yang tidak besar, namun memiliki
+              kedekatan yang mendalam, komunikasi yang tulus, serta ruang
+              untuk bertukar gagasan secara terbuka.
+            </p>
+          </div>
+
+          <div class="trait-cards reveal">
+
+            <div class="trait-card">
+              <div class="trait-icon green" aria-hidden="true"></div>
+              <div class="trait-info">
+                <h3>Tech Enthusiast</h3>
+                <p>Mahasiswa Informatika yang berkomitmen mempelajari teknologi</p>
+              </div>
+            </div>
+
+            <div class="trait-card">
+              <div class="trait-icon orange" aria-hidden="true"></div>
+              <div class="trait-info">
+                <h3>Visual Storyteller</h3>
+                <p>Mengekspresikan sesuatu dengan sketsa</p>
+              </div>
+            </div>
+
+            <div class="trait-card">
+              <div class="trait-icon brown" aria-hidden="true"></div>
+              <div class="trait-info">
+                <h3>Adventure Seeker</h3>
+                <p>Menjelajahi berbagai tempat dengan sepeda motor.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-name">Wibi</span>
+        <p>Informatika · Menggambar · Touring</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="hobby.html">Hobby</a>
+        <a href="gallery.html">Gallery</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Komang Sila Nuartha Wibisana</p>
+    </div>
+  </div>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
